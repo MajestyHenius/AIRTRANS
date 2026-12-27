@@ -1,0 +1,41 @@
+{
+  "indices": [
+    0,
+    2
+  ],
+  "mean": [
+    -0.5212159124639746,
+    1.6545314833668863
+  ],
+  "std": [
+    0.49300540447795094,
+    1.3373287939374288
+  ],
+  "coefficient": [
+    [
+      1.9229715248000345,
+      9.037327811313654
+    ]
+  ],
+  "intercept": [
+    1.4255860868695565
+  ],
+  "training_frames": [
+    "aerial03_fixed_01",
+    "aerial03_fixed_02",
+    "aerial03_fixed_03",
+    "aerial03_fixed_04",
+    "aerial03_fixed_05",
+    "aerial03_fixed_06"
+  ],
+  "training_points": 10200,
+  "decoder": {
+    "seed": 0.95,
+    "grow": 0.5,
+    "min_component": 1
+  },
+  "n_iter": [
+    11
+  ],
+  "eval_labels_used": false
+}
